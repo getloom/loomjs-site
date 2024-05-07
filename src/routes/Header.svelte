@@ -1,6 +1,6 @@
 <script>
-	import { page } from '$app/stores';
-	import github from '$lib/images/github.svg';
+	import { page } from '$app/stores';	
+	import logo from '$lib/images/loom-logo.svg';
 </script>
 
 <header>
@@ -15,15 +15,16 @@
 			<li aria-current={$page.url.pathname === '/get-started' ? 'page' : undefined}>
 				<a href="/get-started">Start</a>
 			</li>
-			<li aria-current={$page.url.pathname === '/demo' ? 'page' : undefined}>
-				<a href="/demo">Demo</a>
+			<li aria-current={$page.url.pathname === '/docs' ? 'page' : undefined}>
+				<a href="/docs">Docs</a>
 			</li>
 			<li aria-current={$page.url.pathname === '/login' ? 'page' : undefined}>
 				<a href="/login">Log In</a>
 			</li>
 		</ul>
-	</nav>
+	</nav>	
 </header>
+<img src={logo} alt="SvelteKit" />
 
 <style>
 	header {
@@ -81,5 +82,10 @@
 
 	a:hover {
 		color: var(--color-theme-1);
+	}
+
+	img {
+		height: 25%;
+		margin-top: 1%;
 	}
 </style>
