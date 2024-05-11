@@ -1,4 +1,15 @@
 import { dev } from '$app/environment';
+export const _DOMAIN = 'domain';
+
+export type NameSearchResult = {    
+    results: Array<Result>
+}
+
+export type Result = {
+    site: string,
+    url: string,
+    status: string
+}
 
 // we don't need any JS on this page, though we'll load
 // it in dev so that we get hot module replacement

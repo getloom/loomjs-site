@@ -4,22 +4,38 @@
 	" />
 </svelte:head>
 
+<script type="ts">	
+	/** @type {import('./$types').LayoutData} */
+	export let data;
+	
+	import {_DOMAIN} from './+page.ts';
+	import { page } from '$app/stores';
+	
+	console.log(data);
+	const searchBox = $page.url.searchParams.get(_DOMAIN);
+</script>
+
 <div class="text-column">
 	<h1>Let's get started</h1>
 
-	<form action="/get-started/sign-up/check">
-		<input type="search" name="domain">
-		<!-- TODO have a text box here that takes in a URL-->
-		<!-- Form needs to submit to backend server action-->
-		<!-- To check DNS backend server needs to make this call:-->
-		<!-- 'https://api.sandbox.namecheap.com/xml.response?ApiUser=greatbaconbits&ApiKey=836cb63bf5be4eb19d5e03b7be12f5c7&UserName=greatbaconbits&ClientIp=71.211.180.66&Command=namecheap.domains.check&DomainList=quiche.pizza'-->
-		<!-- For twitter lookup : https://oauth-playground.glitch.me/?id=findUserByUsername&params=%28%27query%21%28%29%7Ebody%21%27%27%7Epath%21%28%27*%7E**username%21%27TwitterDev%27%29%01*_-->
-		<!-- Instagram-->
-		<!-- TikTok-->
-		<!-- BlueSky-->
-		<!-- Mastadon-->
+	<form action="/get-started/sign-up">
+		<input type="search" name={_DOMAIN} value={searchBox}>
+		<button>Search</button>				
 		<!-- TODO also attach a captcha of some sort to form submission; look at altcha?-->
 	</form>
+
+	{#if data.results?.length > 0}
+	<div class="results">
+		<table>			
+			<tr>
+				<td>Name</td>
+				<td>Site</td>
+				<td>Available</td>
+			</tr>			
+			<!-- TODO loop data to genearte table-->
+		</table>
+	</div>
+	{/if}
 </div>
 
 
