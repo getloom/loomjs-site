@@ -10,29 +10,38 @@
 	
 	import {_DOMAIN} from './+page.ts';
 	import { page } from '$app/stores';
-	
-	console.log(data);
+		
 	const searchBox = $page.url.searchParams.get(_DOMAIN);
 </script>
 
 <div class="text-column">
 	<h1>Let's get started</h1>
 
+	<!-- TODO add some simple front end URL validation-->
 	<form action="/get-started/sign-up">
 		<input type="search" name={_DOMAIN} value={searchBox}>
 		<button>Search</button>				
 		<!-- TODO also attach a captcha of some sort to form submission; look at altcha?-->
 	</form>
 
+	{#if data.query}
+	<div class="query">
+		<h3>Results for {data.query}</h3>
+	</div>
+	{/if}
 	{#if data.results?.length > 0}
 	<div class="results">
 		<table>			
 			<tr>
-				<td>Name</td>
-				<td>Site</td>
-				<td>Available</td>
-			</tr>			
-			<!-- TODO loop data to genearte table-->
+				<td>Name</td>				
+				<td>Available?</td>
+			</tr>
+			{#each data.results as result}			
+			<tr>
+				<td><a href="{result.url}" target="_blank">{result.site}</a></td>				
+				<td>{result.status}</td>
+			</tr>
+			{/each}
 		</table>
 	</div>
 	{/if}

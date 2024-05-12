@@ -2,6 +2,7 @@ import { dev } from '$app/environment';
 export const _DOMAIN = 'domain';
 
 export type NameSearchResult = {    
+    query: string,
     results: Array<Result>
 }
 
