@@ -4,26 +4,36 @@
 	" />
 </svelte:head>
 
-<script type="ts">	
-	/** @type {import('./$types').LayoutData} */
-	export let data;
-	
+<script lang="ts">	
 	import {_DOMAIN} from './+page.ts';
 	import { page } from '$app/stores';
+	import { Turnstile } from 'svelte-turnstile';
 		
+	
+	/** @type {import('./$types').LayoutData} */
+	export let data;	
+	
 	const searchBox = $page.url.searchParams.get(_DOMAIN);
+	$: enableSubmit = false;
+
+	function handleCallback(event: { detail: { token: any; }; }){
+		if(event.detail.token){
+			enableSubmit = true;
+		}
+	}	
 </script>
 
 <div class="text-column">
 	<h1>Let's get started</h1>
 
-	<!-- TODO add some simple front end URL validation-->
+	<!-- TODO add some simple front end/backend URL validation-->
 	<form action="/get-started/sign-up">
 		<input type="search" name={_DOMAIN} value={searchBox}>
-		<button>Search</button>				
-		<!-- TODO also attach a captcha of some sort to form submission; look at altcha?-->
-		<!-- TODO to mitigate spam attacks via URL loading, need to not rely on query params for this-->
+		<button type="submit" disabled={!enableSubmit}>Search</button>						
+		<!-- TODO to mitigate spam attacks via URL loading & validate credentials, need to post data to backend-->
+		<Turnstile on:turnstile-callback={handleCallback} siteKey="3x00000000000000000000FF" />
 	</form>
+	
 
 	{#if data.query}
 	<div class="query">
