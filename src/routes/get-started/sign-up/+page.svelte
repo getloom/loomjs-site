@@ -22,6 +22,7 @@
 		<input type="search" name={_DOMAIN} value={searchBox}>
 		<button>Search</button>				
 		<!-- TODO also attach a captcha of some sort to form submission; look at altcha?-->
+		<!-- TODO to mitigate spam attacks via URL loading, need to not rely on query params for this-->
 	</form>
 
 	{#if data.query}
