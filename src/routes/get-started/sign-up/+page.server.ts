@@ -4,9 +4,16 @@ import {NC_USER, NC_KEY, NC_IP, NC_URL} from '$env/static/private';
 /** @type {import('./$types').PageServerLoad} */
 export async function load({ url }) {
 	const domain = url.searchParams.get(_DOMAIN) || "";
-  if (!domain) return {};
+  const name = domain.split(".")[0];
+  if (!domain || !name) return {};
   //TODO add some simple URL validation
-    const results = await Promise.all([fetchNamecheap(domain)]);
+    const results = await Promise.all([
+      fetchNamecheap(domain), 
+      fetchInstagram(name), 
+      fetchTikTok(name), 
+      fetchBluesky(name), 
+      fetchMastodon(name),
+    ]);
 
     return {
       query: domain,
@@ -48,8 +55,36 @@ async function fetchNamecheap(domain: string): Promise<Result>{
   };
 }
 
-    // <!-- For twitter lookup : https://oauth-playground.glitch.me/?id=findUserByUsername&params=%28%27query%21%28%29%7Ebody%21%27%27%7Epath%21%28%27*%7E**username%21%27TwitterDev%27%29%01*_-->
-    // <!-- Instagram-->
-    // <!-- TikTok-->
-    // <!-- BlueSky-->
-    // <!-- Mastadon-->
+
+async function fetchInstagram(name: string): Promise<Result>{
+  return {
+    site: "Instagram",
+    url: `https://www.instagram.com/${name}/`,
+    status: '⚙️'
+  }
+}
+
+
+async function fetchTikTok(name: string): Promise<Result>{   
+  return {
+    site: "TikTok",
+    url: `https://tiktok.com/@${name}`,
+    status: '⚙️'
+  };
+}
+
+async function fetchBluesky(name: string): Promise<Result> {
+  return {
+    site: "Bluesky",
+    url: `https://bsky.app/profile/${name}.bsky.social`,
+    status: '⚙️'
+  }
+}
+
+async function fetchMastodon(name: string): Promise<Result> {
+  return {
+    site: "Mastodon",
+    url: `https://mastodon.social/@${name}`,
+    status: '⚙️'
+  }
+}

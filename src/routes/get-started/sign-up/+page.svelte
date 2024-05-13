@@ -27,19 +27,20 @@
 	{#if data.query}
 	<div class="query">
 		<h3>Results for {data.query}</h3>
+		<h4>✔️ Available! | ⛔ Taken | ⚠️ Error | ⚙️ Clink Link to Check</h4>
 	</div>
 	{/if}
 	{#if data.results?.length > 0}
 	<div class="results">
 		<table>			
 			<tr>
-				<td>Name</td>				
+				<td>Site</td>				
 				<td>Available?</td>
 			</tr>
 			{#each data.results as result}			
 			<tr>
-				<td><a href="{result.url}" target="_blank">{result.site}</a></td>				
-				<td>{result.status}</td>
+				<td><a href="{result.url}" target="_blank" rel="noopener noreferrer">{result.site}</a></td>				
+				<td class="status">{result.status}</td>
 			</tr>
 			{/each}
 		</table>
@@ -55,5 +56,15 @@
 
 	form {
 		text-align: center;
+	}
+	.status {
+		text-align: center;
+	}
+	.query {
+		text-align: center;
+	}
+	.results {
+		
+		align-self: center;
 	}
 </style>
