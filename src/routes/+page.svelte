@@ -13,10 +13,10 @@
 	</h1>
 	<section>
 		<p>
-			Loom is a free and open-source, programmable social platform with a mission to put users back in the driver's seat of communicating online.
+			Loom is a free and open-source, programmable social platform with a mission to put users back in control of their communities.
 		</p>
 		<p>
-			If you're looking for a tool to help keep your tabletop group going, organize a game tournament, track your household's chore list, start a small business, or anything else you might want to do that requires you to connect with other people, Loom is the tool for you!			
+			So if you're looking for a tool to organize your tabletop group, coordinate your soccer leage, track your household's chore list, or anything else you might want to do that requires connecting with other people, Loom is the tool for you!			
 		</p>
 		<p>
 			If you want dive in you can just <a href="/get-started">get started</a> with your own instance.
