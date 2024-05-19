@@ -1,9 +1,23 @@
 import {_DOMAIN, type NameSearchResult, type Result} from './+page.ts';
-import {NC_USER, NC_KEY, NC_IP, NC_URL} from '$env/static/private';
+import {NC_USER, NC_KEY, NC_IP, NC_URL, CF_SECRET} from '$env/static/private';
 
-/** @type {import('./$types').PageServerLoad} */
-export async function load({ url }) {
-	const domain = url.searchParams.get(_DOMAIN) || "";
+const _CF_TOKEN = 'cf-turnstile-response';
+
+/** @type {import('./$types').Actions} */
+export const actions = {
+  default: async ({request}) => {
+    const data = await request.formData();
+  console.log(data)  
+	const domain = data.get(_DOMAIN ) as string || "";
+  const token = data.get(_CF_TOKEN) as string || "";
+  const ip = request.headers.get('CF-Connecting-IP') as string || "";
+  const verified = await cloudflareVerify(token,ip)
+  
+  if (!verified) {
+    console.log("failed to verify");
+    return;
+  };
+
   const name = domain.split(".")[0];
   if (!domain || !name) return {};
   //TODO add some simple URL validation
@@ -20,6 +34,7 @@ export async function load({ url }) {
       results
 	  } as NameSearchResult;
 }
+};
 
 //TODO is there a namecheap client package?
 const NAMECHEAP_QUERY: string = 
@@ -55,6 +70,29 @@ async function fetchNamecheap(domain: string): Promise<Result>{
   };
 }
 
+async function cloudflareVerify(token: string, ip: string){
+  const formData = new FormData();
+  formData.append('secret',CF_SECRET);
+  formData.append('response', token);
+  formData.append('remoteip', ip);
+
+  const url = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
+	const result = await fetch(url, {
+		body: formData,
+		method: 'POST',
+	});
+
+	const outcome = await result.json();
+  console.log(outcome);
+	if (outcome.success) {
+    console.log('passed');
+		return true;
+	} else {
+    console.log('failed');
+    return false;
+  }
+
+}
 
 async function fetchInstagram(name: string): Promise<Result>{
   return {
