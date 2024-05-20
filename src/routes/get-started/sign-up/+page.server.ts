@@ -6,21 +6,19 @@ const _CF_TOKEN = 'cf-turnstile-response';
 /** @type {import('./$types').Actions} */
 export const actions = {
   default: async ({request}) => {
-    const data = await request.formData();
-  console.log(data)  
-	const domain = data.get(_DOMAIN ) as string || "";
-  const token = data.get(_CF_TOKEN) as string || "";
-  const ip = request.headers.get('CF-Connecting-IP') as string || "";
-  const verified = await cloudflareVerify(token,ip)
+    const data = await request.formData();  
+	  const domain = data.get(_DOMAIN ) as string || "";
+    const token = data.get(_CF_TOKEN) as string || "";
+    const ip = request.headers.get('CF-Connecting-IP') as string || "";
+    const verified = await cloudflareVerify(token,ip)
   
-  if (!verified) {
-    console.log("failed to verify");
-    return;
-  };
+    if (!verified) {      
+      return;
+    };
 
-  const name = domain.split(".")[0];
-  if (!domain || !name) return {};
-  //TODO add some simple URL validation
+    const name = domain.split(".")[0];
+    if (!domain || !name) return {};
+    //TODO add some simple URL validation
     const results = await Promise.all([
       fetchNamecheap(domain), 
       fetchInstagram(name), 
