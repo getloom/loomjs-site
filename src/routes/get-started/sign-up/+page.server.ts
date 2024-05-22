@@ -1,5 +1,5 @@
 import {_DOMAIN, type NameSearchResult, type Result} from './+page.ts';
-import {NC_USER, NC_KEY, NC_IP, NC_URL, CF_SECRET} from '$env/static/private';
+import {NC_USER, NC_KEY, DEPLOY_IP, NC_URL, CF_SECRET} from '$env/static/private';
 
 const _CF_TOKEN = 'cf-turnstile-response';
 
@@ -40,7 +40,7 @@ const NAMECHEAP_QUERY: string =
 ?ApiUser=${NC_USER}
 &ApiKey=${NC_KEY}
 &UserName=${NC_USER}
-&ClientIp=${NC_IP}
+&ClientIp=${DEPLOY_IP}
 &Command=namecheap.domains.check
 &DomainList=`;
 
@@ -80,13 +80,10 @@ async function cloudflareVerify(token: string, ip: string){
 		method: 'POST',
 	});
 
-	const outcome = await result.json();
-  console.log(outcome);
-	if (outcome.success) {
-    console.log('passed');
+	const outcome = await result.json();  
+	if (outcome.success) {    
 		return true;
-	} else {
-    console.log('failed');
+	} else {    
     return false;
   }
 

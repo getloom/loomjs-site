@@ -19,7 +19,7 @@
 				<a href="/docs">Docs</a>
 			</li>
 			<li aria-current={$page.url.pathname === '/login' ? 'page' : undefined}>
-				<a href="/login">Log In</a>
+				<a href="https://hub.getloom.org">Log In</a>
 			</li>
 		</ul>
 	</nav>	

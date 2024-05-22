@@ -16,7 +16,7 @@
 		<button formaction="/get-started/sign-up">Sign Up</button>
 	</form>
 	<p>
-		However, if you're comfortable running and maintaining your own hardware & software, you can check out the instructions for self-hosting <a href="https://demo.getloom.org/docs">here</a>.
+		However, if you're comfortable running and maintaining your own hardware & software, you can check out the instructions for self-hosting <a href="/docs">here</a>.
 	</p>
 </div>
 

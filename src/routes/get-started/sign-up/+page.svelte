@@ -13,7 +13,7 @@
 	export let form: NameSearchResult;	
 	
 	const searchBox = $page.url.searchParams.get(_DOMAIN);
-	$: enableSubmit = false;
+	$: enableSubmit = form ? true : false;
 
 	function handleCallback(event: { detail: { token: any; }; }){
 		if(event.detail.token){
