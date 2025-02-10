@@ -26,13 +26,13 @@
 	</p>
 	<h2>We...</h2>	
 	<ul>
-		<li>put the people who use our software first</li>
+		<li>put people over profits</li>
 		<li>seek sustainability through aligned incentives</li>
 		<li>are intentional about collaboration, community, and governance</li>
 		<li>push for accessibility, inclusivity, and diversity</li>
 		<li>lean towards open source, interoperability, and extensibility</li>
 		<li>distribute power through democratic processes</li>
-		<li>keep the project transparent and accountable</li>
+		<li>keep things transparent and accountable</li>
 		<li>strive for simplicity and efficiency</li>
 		<li>maintain privacy by default</li>
 		<li>foster a culture of learning and experimentation</li>		
