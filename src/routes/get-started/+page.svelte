@@ -7,16 +7,10 @@
 	<h1>Let's get started</h1>
 
 	<p>
-		There are two options for spinning up your own instance of Loom; managed or self-hosted.
-	</p>	
-	<p>
-		The fastest, simplest, and most painless option is to sign up for an account with us and get your first instance up and running within minutes.
+		Currently the only option for deploying your own instance of Loom involves self-hosting. The project plans to sustain itself long term by offering paid hosting options in the future though.
 	</p>
-	<form>
-		<button formaction="/get-started/sign-up">Sign Up</button>
-	</form>
 	<p>
-		However, if you're comfortable running and maintaining your own hardware & software, you can check out the instructions for self-hosting <a href="/docs">here</a>.
+		For now though, check out the instructions here for a self-hosted deployment [TODO]
 	</p>
 </div>
 
