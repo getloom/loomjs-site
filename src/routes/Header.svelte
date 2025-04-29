@@ -18,6 +18,9 @@
 			<li aria-current={$page.url.pathname === '/docs' ? 'page' : undefined}>
 				<a href="/docs">Docs</a>
 			</li>
+			<li aria-current={$page.url.pathname === '/roadmap' ? 'page' : undefined}>
+				<a href="/roadmap">Roadmap</a>
+			</li>
 			<li aria-current={$page.url.pathname === '/login' ? 'page' : undefined}>
 				<a href="https://hub.getloom.org">Log In</a>
 			</li>
