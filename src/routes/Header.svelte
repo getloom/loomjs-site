@@ -16,7 +16,7 @@
 				<a href="/get-started">Start</a>
 			</li>
 			<li aria-current={$page.url.pathname === '/docs' ? 'page' : undefined}>
-				<a href="/docs">Docs</a>
+				<a href="https://github.com/getloom/loom/blob/main/docs/introduction.md">Docs</a>
 			</li>
 			<li aria-current={$page.url.pathname === '/roadmap' ? 'page' : undefined}>
 				<a href="/roadmap">Roadmap</a>

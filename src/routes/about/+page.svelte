@@ -10,17 +10,19 @@
 		Loom's mission is to use technology to help knit communities together.
 	</p>
 	<p>
-		As part of our mission we're developing <a href="https://github.com/getloom/loom">Loom</a>, a free and open source programmable social platform for building and maintaing communities.
+		As part of our mission we're developing <a href="https://github.com/getloom/loom">Loom</a>, a free and open source programmable social platform for building and maintaining communities.
 	</p>
 	<p>
-		Thus, a deployment of Loom (or an "instance") serves a central platform for any given community. 
+		It works in this way:
+	<ol>
+		<li>A deployment of Loom (or an "instance") serves as a central platform for any given community. </li>
 		
-		Specialized "hubs" containing further specialized "spaces" allow for the common context of social interactions. 
+		<li>Specialized "hubs" containing further specialized "spaces" allow for the creation and management of a common context for online social interactions. </li>
 		
-		Finally, those "spaces" themselves allow for customized "views" to be programmed, allowing for communities to constantly hone the platform itself to better suit their needs.
-		
-		This is how we seek to help us connect, by putting the power & control of social networks back into the hands of the people who actually make them.
-	</p>
+		<li>Finally, those "spaces" themselves allow for customized "views" to be programmed, allowing for communities to constantly hone the platform itself to better suit their needs.</li>
+	</ol>	
+		This is how we seek to help us connect, by putting the power & control of social networks back into the hands of the people who actually make them what they are.
+	
 	<p>
 		In pursuit of the mission we also have a set of values we maintain:
 	</p>
