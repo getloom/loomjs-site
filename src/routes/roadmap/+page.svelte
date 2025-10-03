@@ -3,8 +3,8 @@
   </script>
   
   <Timeline>
-    <TimelineItem title="Loom Enters Early Access" date="November 2025">
-      <p class="mb-4 text-base font-normal text-gray-500 dark:text-gray-400">The beginning of the next chapter. Loom enters early-access and begins soliciting public feedback and contributions.</p>      
+    <TimelineItem title="🎉 Loom Enters Early Access" date="Reached October 1st, 2025">
+      <p class="mb-4 text-base font-normal text-gray-500 dark:text-gray-400">The beginning of the next chapter. Loom has entered early access and is soliciting public feedback and contributions.</p>      
     </TimelineItem>
     <TimelineItem title="Add Polls As First Class System">
       <p class="text-base font-normal text-gray-500 dark:text-gray-400">Let's add a dedicated polling system that can integrate with the underlying Roles & Permissions system.</p>

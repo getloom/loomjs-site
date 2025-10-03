@@ -3,15 +3,16 @@
 	<meta name="description" content="About Loom" />
 </svelte:head>
 
-<div class="text-column">
-	<h1>About Loom</h1>
-
-	<p>
-		Loom's mission is to use technology to help knit communities together.
-	</p>
+<div class="text-column">		
+	<h1>Loom's mission is to use technology to help knit communities together.</h1>	
 	<p>
 		As part of our mission we're developing <a href="https://github.com/getloom/loom">Loom</a>, a free and open source programmable social platform for building and maintaining communities.
 	</p>
+	
+	<div class="iframe-container">
+		<iframe width="560" height="315" src="https://www.youtube.com/embed/WSNhlI5Lex8?si=MqR3n_jVmzH6aXAG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+	</div>
+
 	<p>
 		It works in this way:
 	<ol>
@@ -40,3 +41,15 @@
 		<li>foster a culture of learning and experimentation</li>		
 	</ul>	
 </div>
+
+<style>
+	.iframe-container {
+    width: 100%;
+    text-align: center;
+}
+.iframe-container iframe {
+    margin: 0 auto;
+    display: block;
+}
+
+</style>
