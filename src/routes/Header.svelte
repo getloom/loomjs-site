@@ -27,7 +27,7 @@
 		</ul>
 	</nav>	
 </header>
-<img src={logo} alt="SvelteKit" />
+<img src={logo} alt="Loom" />
 
 <style>
 	header {
@@ -88,7 +88,9 @@
 	}
 
 	img {
-		height: 25%;
-		margin-top: 1%;
+		display: block;
+		width: clamp(80px, 15vw, 140px);
+		height: auto;
+		margin: 1rem auto 0;
 	}
 </style>
