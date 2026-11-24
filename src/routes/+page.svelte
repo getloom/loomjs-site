@@ -33,7 +33,7 @@
 		</p>
 	</div>
 		<p>
-			Learn more about the framework & software on the <a href="/about">about</a> page.
+			Learn more about the project on the <a href="/about">about</a> or <a href="/framework">framework</a> pages.
 		</p>
 		<p>
 			Or <a href="/get-started">get started</a> with running your own hub.
