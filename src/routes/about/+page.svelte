@@ -1,26 +1,22 @@
 <svelte:head>
-	<title>About</title>
+	<title>About the project</title>
 	<meta name="description" content="About Loom" />
 </svelte:head>
 
 <div class="text-column">		
 	<h1>Loom's mission is to use technology to help knit communities together.</h1>	
 	<p>
-		As part of our mission we're developing <a href="https://github.com/getloom/loom">Loom</a>, a free and open source programmable social platform for building and maintaining communities.
-	</p>
-	
-	<div class="iframe-container">
-		<iframe width="560" height="315" src="https://www.youtube.com/embed/WSNhlI5Lex8?si=MqR3n_jVmzH6aXAG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-	</div>
+		Developing & maintaining the Loom <a href="/framework">framework</a> alongside an ecosystem of <a href="https://github.com/getloom">free & open-source applications</a> that underpin the programmable, social platforms we envision knitting communities together.
+	</p>		
 
 	<p>
-		It works in this way:
+		When we say programmable, social, platform what we mean is:
 	<ol>
-		<li>A deployment of Loom (or an "instance") serves as a central platform for any given community. </li>
+		<li>PROGRAMMABLE: You own your data, your view, and your product so you can customize it to meet your needs. </li>
 		
-		<li>Specialized "hubs" containing further specialized "spaces" allow for the creation and management of a common context for online social interactions. </li>
+		<li>SOCIAL: Used in community, with a multiplayer experience, and baked in governance. You should be able to vote for your admins. </li>
 		
-		<li>Finally, those "spaces" themselves allow for customized "views" to be programmed, allowing for communities to constantly hone the platform itself to better suit their needs.</li>
+		<li>PLATFORM: Means an integrated, interoperable, unifed experience that you can build on top of.</li>
 	</ol>	
 		This is how we seek to help us connect, by putting the power & control of social networks back into the hands of the people who actually make them what they are.
 	
@@ -41,15 +37,3 @@
 		<li>foster a culture of learning and experimentation</li>		
 	</ul>	
 </div>
-
-<style>
-	.iframe-container {
-    width: 100%;
-    text-align: center;
-}
-.iframe-container iframe {
-    margin: 0 auto;
-    display: block;
-}
-
-</style>

@@ -12,17 +12,20 @@
 			<li aria-current={$page.url.pathname === '/about' ? 'page' : undefined}>
 				<a href="/about">About</a>
 			</li>
-			<li aria-current={$page.url.pathname === '/get-started' ? 'page' : undefined}>
-				<a href="/get-started">Start</a>
+			<li aria-current={$page.url.pathname === '/framework' ? 'page' : undefined}>
+				<a href="/framework">Framework</a>
 			</li>
+			<!-- <li aria-current={$page.url.pathname === '/get-started' ? 'page' : undefined}>
+				<a href="/get-started">Start</a>
+			</li> -->
 			<li aria-current={$page.url.pathname === '/docs' ? 'page' : undefined}>
-				<a href="https://github.com/getloom/loom/blob/main/docs/introduction.md">Docs</a>
+				<a href="https://github.com/getloom/loom-hub">Docs</a>
 			</li>
 			<li aria-current={$page.url.pathname === '/roadmap' ? 'page' : undefined}>
-				<a href="/roadmap">Roadmap</a>
+				<a href="https://github.com/getloom/loom-hub/issues">Roadmap</a>
 			</li>
 			<li aria-current={$page.url.pathname === '/login' ? 'page' : undefined}>
-				<a href="https://hub.getloom.org">Log In</a>
+				<a href="https://hub.loomjs.dev">Log In</a>
 			</li>
 		</ul>
 	</nav>	

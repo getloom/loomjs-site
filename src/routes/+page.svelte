@@ -3,21 +3,21 @@
 </script>
 
 <svelte:head>
-	<title>Home</title>
+	<title>Project Home</title>
 	<meta name="description" content="The home page for getLoom" />
 </svelte:head>
 
 <section>	
 	<h1>
-		Start weaving community with Loom!
+		Start weaving community with the Loom Project!
 	</h1>
 	<section>
 		<p>
-			Loom is a free and open-source, programmable, social platform with a mission to put users back in control of their communities.
+			The Loom project aims to use technology to help knit communities together by developing an application framework and suite of tools that empower communities to own their platforms.
 		</p>
 	<div class="pitch">
 		<p>
-			If you're looking for a tool to:
+			If you think about software that helps:
 		</p> 
 			<ul>
 				<li>organize tabletop game nights</li> 
@@ -29,18 +29,19 @@
 			or anything else that means making community with other people,
 		</p>
 		<p>
-			Loom is the tool for you!			
+			Loom is the project for you!			
 		</p>
 	</div>
 		<p>
-			Learn more about Loom on the <a href="/about">about</a> page or by reading the <a href="https://github.com/getloom/loom/blob/main/docs/introduction.md">docs</a>.
+			Learn more about the framework & software on the <a href="/about">about</a> page.
 		</p>
 		<p>
-			If you want dive right in you can <a href="/get-started">get started</a> with your own instance.
+			Or <a href="/get-started">get started</a> with running your own hub.
 		</p>		
 		<p>
-			Most importantly, please join the project community <a href="https://hub.getloom.org">here!</a>
+			Most importantly, please join the project community <a href="https://hub.loomjs.org">here!</a>
 		</p>
+		<p>Use code LOOMQ42026 to sign up!</p>
 	</section>
 </section>
 
