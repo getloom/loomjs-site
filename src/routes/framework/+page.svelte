@@ -19,4 +19,11 @@
 	</ol>
 
 	<p>That's it!</p>
+
+	<p>The Loom Framework also has some best practices in addition to the above</p>
+	<ul>
+		<li>Align your styling with the Loom Hub's `branding` system</li>
+		<li>Ensure your OIDC flow can auto direct to login if a user is not logged in</li>
+		<li>Allow for the disabling of local password accounts & login</li>
+	</ul>
 </div>
